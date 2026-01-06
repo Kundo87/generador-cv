@@ -1,0 +1,21 @@
+{
+    "title": "AI CV Generator",
+    "step1": "Job Description",
+    "step2": "Your Data",
+    "step3": "Review & Download",
+    "upload_cv": "Upload existing CV (PDF/Image)",
+    "manual_entry": "Manual Entry",
+    "generate_btn": "Generate Optimized CV",
+    "download_cv": "Download CV",
+    "download_cl": "Download Cover Letter",
+    "job_url_label": "Job Offer URL",
+    "job_desc_label": "Or paste Job Description",
+    "name": "Full Name",
+    "summary": "Professional Summary",
+    "optimizing": "Optimizing with AI...",
+    "config": "Configuration",
+    "language": "Language",
+    "theme": "Color Theme",
+    "mode": "AI Mode",
+    "offline_note": "Offline mode requires downloading a model (<2GB)."
+}

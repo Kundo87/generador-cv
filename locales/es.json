@@ -1,0 +1,21 @@
+{
+    "title": "Generador de CV con IA",
+    "step1": "Descripción del Puesto",
+    "step2": "Tus Datos",
+    "step3": "Revisar y Descargar",
+    "upload_cv": "Cargar CV existente (PDF/Imagen)",
+    "manual_entry": "Entrada Manual",
+    "generate_btn": "Generar CV Optimizado",
+    "download_cv": "Descargar CV",
+    "download_cl": "Descargar Carta Presentación",
+    "job_url_label": "Enlace de la Oferta",
+    "job_desc_label": "O pega la descripción",
+    "name": "Nombre Completo",
+    "summary": "Perfil Profesional",
+    "optimizing": "Optimizando con IA...",
+    "config": "Configuración",
+    "language": "Idioma",
+    "theme": "Tema de Color",
+    "mode": "Modo IA",
+    "offline_note": "El modo offline requiere descargar un modelo (<2GB)."
+}
